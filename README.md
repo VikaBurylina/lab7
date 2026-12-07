@@ -27,3 +27,4 @@ docker stop catalog
 Файл `.github/workflows/ci-cd.yml`: job `build` (npm ci → npm test → npm run build →
 артефакт dist) виконується для push і pull request; job `deploy` — лише для push у `main`
 після успішного `build`.
+Репозиторій: https://github.com/VikaBurylina/lab7
