@@ -8,7 +8,7 @@ import {
 } from '../src/catalog.js';
 
 test('empty query returns all resources', () => {
-  assert.equal(filterResources(resources, '').length, 8);
+  assert.equal(filterResources(resources, '').length, 99);
 });
 
 test('search ignores case and spaces', () => {
