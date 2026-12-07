@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Каталог студентських проєктів</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main>
+    <h1>Каталог студентських проєктів</h1>
+    <label for="search">Пошук</label>
+    <input id="search" type="search">
+    <label for="status-filter">Статус</label>
+    <select id="status-filter">
+      <option value="all">Усі</option>
+      <option value="planned">Заплановано</option>
+      <option value="in_progress">У роботі</option>
+      <option value="done">Завершено</option>
+    </select>
+    <p id="status" role="status"></p>
+    <ul id="items"></ul>
+  </main>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+{
+  "name": "devops-catalog",
+  "version": "1.0.0",
+  "description": "Каталог студентських проєктів: CI/CD та Docker (ЛР №7, варіант 3)",
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "build": "node build.mjs"
+  },
+  "keywords": [],
+  "author": "Віка Буриліна",
+  "license": "ISC"
+}
